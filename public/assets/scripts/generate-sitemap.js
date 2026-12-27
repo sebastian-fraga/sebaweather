@@ -1,5 +1,6 @@
-import { SitemapStream, streamToPromise } from "sitemap";
 import { createWriteStream } from "node:fs";
+import { finished } from "node:stream/promises";
+import { SitemapStream } from "sitemap";
 
 const sitemap = new SitemapStream({
     hostname: "https://sebaweather.vercel.app",
@@ -22,6 +23,6 @@ routes.forEach((url) => {
 
 sitemap.end();
 
-await streamToPromise(sitemap);
+await finished(writeStream);
 
 console.log("Sitemap generado");
