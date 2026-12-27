@@ -45,7 +45,7 @@
         "typescript": "~7.1.2",
         "typescript-eslint": "^8.71.1",
         "undici": "8.11.2",
-        "vite": "^8.3.4"
+        "vite": "^8.3.7"
     },
     "overrides": {
         "@vercel/node>path-to-regexp": "6.3.0",
