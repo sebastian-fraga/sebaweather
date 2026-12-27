@@ -1,0 +1,6 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"   # o pip, maven, gomod, docker, etc.
+    directory: "/"
+    schedule:
+      interval: "weekly"
